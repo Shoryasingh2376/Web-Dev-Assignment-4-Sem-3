@@ -1,0 +1,21 @@
+{
+  "name": "connect-hub",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node --experimental-sqlite server.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "bcrypt": "^6.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^16.4.7",
+    "socket.io": "^4.8.1"
+  },
+  "allowScripts": {
+    "bcrypt@6.0.0": true
+  }
+}
